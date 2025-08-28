@@ -5,14 +5,6 @@ It provides a hands-on setup for building and customizing embedded Linux distrib
 
 ---
 
-## 📌 Project Goals
-- Gain practical experience with **Yocto Project**.
-- Build a **custom Linux distribution** from scratch.
-- Learn how to manage **layers, recipes, and dependencies**.
-- Automate builds for reproducibility and collaboration.
-
----
-
 ## ✅ Work Completed
 - **Created `meta-techleef` layer**  
   Includes runtime dependencies developed in earlier work.
