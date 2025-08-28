@@ -1,3 +1,4 @@
 myenv
 kas/build
 kas/layers/poky
+kas/layers/meta-techleef
